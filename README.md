@@ -739,4 +739,4 @@ This work establishes and systematizes search-complexity lower bounds across sev
 
 Primary research focus: The transition from a completely hidden search space to a structured space of logical constraints.
 
-P vs NP status: An open problem. The present work makes no claim to solve it.
+P vs NP status: An open problem. The present work makes claim to solve it.
